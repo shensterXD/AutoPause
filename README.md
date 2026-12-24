@@ -66,3 +66,9 @@ Bug reports, compatibility reports and suggestions are welcome through GitHub Is
 ## License
 
 See the repository's LICENSE file for the license of AutoPause. Third-party components retain their respective licenses.
+
+## Acknowledgements
+
+- **Development assistance:** ChatGPT (OpenAI) was used to assist with code development, debugging, and documentation.
+- **Testing and project direction:** The project was tested, refined, and maintained by [Your GitHub Username].
+- **Media library:** Uses Media.ahk by [Descolada](https://github.com/Descolada/AHK-v2-libraries).
